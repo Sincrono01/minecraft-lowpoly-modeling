@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated model outputs
+examples/output/
+output/
+renders/
+*.bbmodel.bak
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

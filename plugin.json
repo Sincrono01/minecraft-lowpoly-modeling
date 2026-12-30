@@ -1,0 +1,11 @@
+{
+  "name": "minecraft-lowpoly-modeling",
+  "version": "1.0.1",
+  "author": {
+    "name": "Sincrono01",
+    "url": "https://github.com/Sincrono01"
+  },
+  "repository": "https://github.com/Sincrono01/minecraft-lowpoly-modeling",
+  "homepage": "https://github.com/Sincrono01/minecraft-lowpoly-modeling",
+  "description": "Create, texture, validate, and render verified Minecraft low-poly 3D models (props, foliage, vehicles, architecture, dioramas) in Blockbench .bbmodel format with locked texel density, hue-shifted pixel-art textures, baked AO, and binary alpha cutouts."
+}
